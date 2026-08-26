@@ -222,10 +222,10 @@ layout/MAC_unit.gds
 The final physical dimensions are approximately:
 
 ```text
-Width  � 165.2 µm
-Height � 175.9 µm
-Area   � 29,000 µm²
-       � 0.029 mm²
+Width   165.2 µm
+Height  175.9 µm
+Area    29,000 µm²
+        0.029 mm²
 ```
 
 ## Project Structure
@@ -303,6 +303,6 @@ Potential improvements include:
 
 **Vikas Gowdas M S**
 
-Master's Student � Electrical Engineering / Electronics Design and Technology
+Master's Student : Electrical Engineering / Electronics Design and Technology
 
 Interested in ASIC Design, RTL Design, VLSI
